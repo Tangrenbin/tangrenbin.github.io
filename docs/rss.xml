@@ -1,5 +1,24 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>唐任斌的博客</title><link>https://tangrenbin.github.io</link><description>探索技术边界的思考与分享</description><copyright>唐任斌的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://tangrenbin.github.io</link></image><lastBuildDate>Sat, 10 Oct 2026 19:35:29 +0000</lastBuildDate><managingEditor>唐任斌的博客</managingEditor><ttl>60</ttl><webMaster>唐任斌的博客</webMaster><item><title>你的专属 8 周胸肌 + 腹肌训练计划（含配图）</title><link>https://tangrenbin.github.io/post/ni-de-zhuan-shu-%208%20-zhou-xiong-ji-%20%2B%20-fu-ji-xun-lian-ji-hua-%EF%BC%88-han-pei-tu-%EF%BC%89.html</link><description># 你的专属 8 周胸肌 + 腹肌训练计划
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>唐任斌的博客</title><link>https://tangrenbin.github.io</link><description>探索技术边界的思考与分享</description><copyright>唐任斌的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://tangrenbin.github.io</link></image><lastBuildDate>Mon, 07 Dec 2026 03:18:39 +0000</lastBuildDate><managingEditor>唐任斌的博客</managingEditor><ttl>60</ttl><webMaster>唐任斌的博客</webMaster><item><title>tmux 终端复用器完全入门指南</title><link>https://tangrenbin.github.io/post/tmux%20-zhong-duan-fu-yong-qi-wan-quan-ru-men-zhi-nan.html</link><description># tmux 终端复用器完全入门指南
+
+## 目录
+
+- [什么是 tmux](#什么是-tmux)
+- [核心概念：会话、窗口与窗格](#核心概念会话窗口与窗格)
+- [安装与启动](#安装与启动)
+- [前缀键机制](#前缀键机制)
+- [会话管理](#会话管理)
+- [窗口管理](#窗口管理)
+- [窗格管理](#窗格管理)
+- [典型使用场景](#典型使用场景)
+- [进阶配置与实用技巧](#进阶配置与实用技巧)
+- [重要限制与总结](#重要限制与总结)
+
+---
+
+## 什么是 tmux
+
+**tmux** 是一款 **终端复用器**（Terminal Multiplexer）。</description><guid isPermaLink="true">https://tangrenbin.github.io/post/tmux%20-zhong-duan-fu-yong-qi-wan-quan-ru-men-zhi-nan.html</guid><pubDate>Mon, 07 Dec 2026 03:17:50 +0000</pubDate></item><item><title>你的专属 8 周胸肌 + 腹肌训练计划（含配图）</title><link>https://tangrenbin.github.io/post/ni-de-zhuan-shu-%208%20-zhou-xiong-ji-%20%2B%20-fu-ji-xun-lian-ji-hua-%EF%BC%88-han-pei-tu-%EF%BC%89.html</link><description># 你的专属 8 周胸肌 + 腹肌训练计划
 
 根据你的情况：18–29 岁、在家训练、无器械、目前能做 6–15 个标准俯卧撑、体型正常，目标是**胸肌更厚、腹肌更明显**。</description><guid isPermaLink="true">https://tangrenbin.github.io/post/ni-de-zhuan-shu-%208%20-zhou-xiong-ji-%20%2B%20-fu-ji-xun-lian-ji-hua-%EF%BC%88-han-pei-tu-%EF%BC%89.html</guid><pubDate>Sat, 10 Oct 2026 06:46:11 +0000</pubDate></item><item><title>50次游泳卡消费记录</title><link>https://tangrenbin.github.io/post/50-ci-you-yong-qia-xiao-fei-ji-lu.html</link><description># 50次游泳卡消费记录
 
